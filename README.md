@@ -101,6 +101,20 @@ Para acceder a la API, abrid el navegador y acceded a la siguiente URL:
 http://localhost:5000
 ```
 
+### 0.3. Cliente (React)
+La app de React se crea en la carpeta `client` (ver [sección 5](#5-creación-de-la-app-con-react)). Como al principio del taller esa carpeta está vacía, el contenedor del cliente **no** se levanta con `docker-compose up -d`. Una vez creado el proyecto, cualquiera puede ponerlo en marcha sin tener Node instalado:
+```bash
+docker-compose up -d --build client
+```
+La app estará disponible en:
+```bash
+http://localhost:5173
+```
+El código se copia dentro de la imagen, así que después de cambiar el código o añadir dependencias (`package.json`) hay que volver a ejecutar el comando anterior. Para ver los logs:
+```bash
+docker logs taller_client
+```
+
 
 ## 1. Presentación de la base de datos y análisis exploratorio de datos
 
